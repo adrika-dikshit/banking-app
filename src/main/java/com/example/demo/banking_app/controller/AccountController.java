@@ -58,7 +58,7 @@ public class AccountController { // defines controller class
     }
     //delete account
     @DeleteMapping("/{id}")
-    public ResponseEntity<String> deleteAccount(Long id){
+    public ResponseEntity<String> deleteAccount(@PathVariable Long id){
         accountService.deleteAccount(id);
         return ResponseEntity.ok("Account is deleted");
     }
