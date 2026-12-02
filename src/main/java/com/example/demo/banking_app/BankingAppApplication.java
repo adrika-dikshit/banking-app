@@ -17,3 +17,4 @@ public class BankingAppApplication {
 //is controller scanned inside package
 //does it have @restController
 //and is the mapping correct
+
